@@ -8,7 +8,7 @@ An entry for the [make.fun bounty](https://make.fun/bounty/u-hamsyh-sol-tomorrow
 
 ## The call
 
-> SOL closes tomorrow at $60–$63, an oversold bounce after today's 15% flush, as BTC stabilizes above $43,000 and dip buyers defend the $55 level; a daily close below $52 invalidates the call.
+> SOL closes tomorrow at $60–$63, an oversold bounce after today's 15% flush, as BTC steadies above $43,000 and dip buyers defend $55; a daily close below $52 invalidates the call.
 
 Grounded in the live market at build time (5 Dec 2026, ~11:13 UTC, CoinGecko): SOL $56.68, −15.35% in 24h; BTC $43,820, −14.56% — a broad crash day. The call looks for an oversold bounce toward $60–$63, with $55 as the level dip buyers must defend and a daily close below $52 as the checkable invalidation.
 
